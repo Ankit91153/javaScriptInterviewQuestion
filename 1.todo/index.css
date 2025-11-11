@@ -1,0 +1,50 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.todo-app {
+  max-width: 500px;
+  width: 100%;
+  margin-top: 50px;
+  border: 1px solid #ccc;
+}
+.input-container {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+.input-container form {
+  display: flex;
+  width: 100%;
+}
+.input-container input {
+  flex: 1;
+  padding: 10px;
+
+  font-size: 16px;
+}
+
+.task-list-container {
+  border: 1px solid red;
+  text-align: center;
+}
+.task-items {
+  border: 1px solid green;
+}
+.task-item {
+  border-bottom: 1px solid blue;
+  display: flex;
+}
+.task-content {
+  width: 100%;
+}
+.task-content h3 {
+  display: flex;
+  flex: 1;
+  border: 1px solid orange;
+}
